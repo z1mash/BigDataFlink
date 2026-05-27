@@ -102,8 +102,7 @@ BigDataFlink/
 ├── sql/
 │   └── init.sql                   # DDL схемы БД
 ├── docker-compose.yml             # Вся инфраструктура
-├── TUTORIAL.md                    # Инструкция по запуску
-└── report.md                      # Данный отчёт
+└── report.md                      
 ```
 
 ---
